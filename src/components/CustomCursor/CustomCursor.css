@@ -1,0 +1,78 @@
+html.has-cursor,
+html.has-cursor * {
+  cursor: none !important;
+}
+
+.cursor__ring,
+.cursor__dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1150;
+  pointer-events: none;
+  will-change: transform;
+}
+
+.cursor__ring {
+  display: grid;
+  place-items: center;
+  mix-blend-mode: difference;
+}
+
+.cursor__circle {
+  grid-area: 1 / 1;
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--white);
+  border-radius: 50%;
+  transition: width 0.5s var(--ease-out), height 0.5s var(--ease-out), background-color 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.cursor__label {
+  grid-area: 1 / 1;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--ink);
+  white-space: nowrap;
+  opacity: 0;
+  transform: scale(0.6);
+  transition: opacity 0.25s ease, transform 0.5s var(--ease-out);
+}
+
+.cursor__dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--white);
+  mix-blend-mode: difference;
+  transition: opacity 0.2s ease;
+}
+
+.cursor__ring[data-state='link'] .cursor__circle {
+  width: 56px;
+  height: 56px;
+  background: var(--white);
+}
+
+.cursor__ring[data-state='label'] {
+  mix-blend-mode: normal;
+}
+.cursor__ring[data-state='label'] .cursor__circle {
+  width: 108px;
+  height: 108px;
+  background: var(--paper);
+  border-color: var(--paper);
+}
+.cursor__ring[data-state='label'] .cursor__label {
+  opacity: 1;
+  transform: none;
+}
+.cursor__ring[data-state='label'] ~ .cursor__dot {
+  opacity: 0;
+}
+
+.cursor__ring.is-pressed .cursor__circle {
+  width: 26px;
+  height: 26px;
+}

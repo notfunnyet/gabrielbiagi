@@ -1,0 +1,48 @@
+.preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 1100;
+  background: var(--ink);
+  color: var(--paper);
+  clip-path: inset(0% 0% 0% 0%);
+}
+
+.preloader__inner {
+  position: absolute;
+  inset: auto var(--gutter) clamp(28px, 6vh, 64px);
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.preloader__name {
+  font-size: clamp(0.9375rem, 1.2vw, 1.0625rem);
+  font-weight: 500;
+  color: var(--ash);
+}
+
+.preloader__count {
+  font-size: clamp(4.5rem, 16vw, 15rem);
+  font-weight: 800;
+  line-height: 0.78;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
+}
+
+.preloader__bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: rgba(236, 236, 236, 0.08);
+}
+
+.preloader__bar span {
+  display: block;
+  height: 100%;
+  background: var(--paper);
+  transform: scaleX(0);
+  transform-origin: left center;
+}

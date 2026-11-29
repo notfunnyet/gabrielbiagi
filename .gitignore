@@ -1,0 +1,32 @@
+
+# Dependências Node
+node_modules/
+
+# Build
+dist/
+build/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+site-packages/
+
+# Ambientes e configurações
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

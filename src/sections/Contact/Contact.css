@@ -1,0 +1,125 @@
+.contact {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: clamp(56px, 10vh, 120px);
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: var(--section-pad) var(--gutter) clamp(48px, 8vh, 96px);
+  background: var(--ink);
+}
+
+.contact__title {
+  font-size: clamp(3rem, 12.4vw, 15rem);
+  font-weight: 800;
+  line-height: 0.86;
+  letter-spacing: -0.045em;
+  color: var(--paper);
+}
+
+.contact__title-line {
+  display: block;
+  white-space: nowrap;
+}
+.contact__title-line + .contact__title-line {
+  padding-left: 18%;
+}
+
+.contact__bottom {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  align-items: start;
+  gap: 40px clamp(24px, 4vw, 72px);
+}
+
+.contact__sub {
+  max-width: 24ch;
+  font-size: clamp(1.25rem, 1.8vw, 1.625rem);
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--fog);
+}
+
+.contact__links {
+  border-top: 1px solid var(--line);
+}
+
+.contact__link {
+  position: relative;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 24px;
+  padding: clamp(18px, 2.6vh, 28px) 0;
+  border-bottom: 1px solid var(--line);
+  overflow: hidden;
+  isolation: isolate;
+  transition: color 0.5s var(--ease-out), padding 0.6s var(--ease-out);
+}
+
+.contact__link::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--paper);
+  transform: scaleY(0);
+  transform-origin: 50% 100%;
+  transition: transform 0.6s var(--ease-out);
+}
+
+.contact__link-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--ash);
+  transition: color 0.5s ease;
+}
+
+.contact__link-value {
+  font-size: clamp(1.25rem, 2.4vw, 2.25rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  overflow-wrap: anywhere;
+  text-align: right;
+}
+
+@media (hover: hover) {
+  .contact__link:hover,
+  .contact__link:focus-visible {
+    color: var(--ink);
+    padding-inline: 20px;
+  }
+  .contact__link:hover::before,
+  .contact__link:focus-visible::before {
+    transform: scaleY(1);
+  }
+  .contact__link:hover .contact__link-label,
+  .contact__link:focus-visible .contact__link-label {
+    color: var(--graphite);
+  }
+}
+
+@media (max-width: 760px) {
+  .contact__bottom {
+    grid-template-columns: 1fr;
+  }
+  .contact__title {
+    font-size: 23vw;
+  }
+  .contact__title-line {
+    white-space: normal;
+  }
+  .contact__title-line + .contact__title-line {
+    padding-left: 0;
+  }
+  .contact__link {
+    flex-direction: column;
+    gap: 6px;
+  }
+  .contact__link-value {
+    text-align: left;
+  }
+}
