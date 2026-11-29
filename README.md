@@ -63,7 +63,7 @@ O site é publicado na [Vercel](https://vercel.com). A cada atualização na bra
 
 ## 📄 Licença
 
-`[]`
+`[MIT]`
 
 ---
 
