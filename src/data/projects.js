@@ -30,16 +30,16 @@ export const projects = [
     alt: 'Página inicial da Saara Odontologia: título “O sorriso certo começa com escuta e precisão.” ao lado da foto de uma paciente em atendimento.',
   },
   {
-    id: 'sweets-energy',
-    name: 'Sweets Energy',
-    description: 'Landing page de produto para a bebida energética sabor morango, com a lata em destaque sobre a tipografia.',
+    id: 'acai-lab',
+    name: 'Açaí Lab',
+    description: 'Landing page para uma marca de açaí, com destaque para os produtos e benefícios e opções de monta o próprio açaí.',
     stack: [], // ex.: ['React', 'GSAP']
-    url: '', // ← COLE AQUI o link do projeto
+    url: 'https://acai-lab-steel.vercel.app/', // ← COLE AQUI o link do projeto
     image: sweets,
     width: 1600,
     height: 792,
     focus: '50% 0%',
-    alt: 'Página da Sweets Energy: lata vermelha sabor morango à frente da palavra MORANGO, com morangos ao redor sobre fundo rosa.',
+    alt: 'Página do Açaí Lab: lata vermelha sabor morango à frente da palavra MORANGO, com morangos ao redor sobre fundo rosa.',
   },
   {
     id: 'estrata',
@@ -47,7 +47,7 @@ export const projects = [
     description:
       'Site institucional para uma consultoria empresarial fictícia: planejamento estratégico, eficiência operacional e governança.',
     stack: [], // ex.: ['React', 'Three.js']
-    url: '', // ← COLE AQUI o link do projeto
+    url: 'https://estrata-six.vercel.app/', // ← COLE AQUI o link do projeto
     image: estrata,
     width: 1600,
     height: 876,
